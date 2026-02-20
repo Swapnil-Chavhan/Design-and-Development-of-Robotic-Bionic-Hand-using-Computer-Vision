@@ -1,0 +1,24 @@
+opencv-python
+mediapipe
+pyserial
+SpeechRecognition
+pyaudio
+
+
+# Poweshell  Command Liner
+
+
+# 1. crete virtual env :   python -m venv venv 
+
+# 2. Activate venv :      ./venv/Scripts/Activate 
+
+# 3. Permission venv :    Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
+
+# 4. Permant Access :     Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+# 5. package Install :    pip install -r requirements.txt
+
+
+
+
+             
